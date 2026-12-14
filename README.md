@@ -244,6 +244,7 @@ footer{text-align:center;padding:40px 22px 60px;color:var(--muted);font-size:.85
   }
   rotate(); setInterval(rotate, 5000);
 })();
+</script>
 <title>Marie Kate | Booking</title>
 
 <!-- EmailJS Library -->
