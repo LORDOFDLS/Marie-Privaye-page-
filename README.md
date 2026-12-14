@@ -244,6 +244,408 @@ footer{text-align:center;padding:40px 22px 60px;color:var(--muted);font-size:.85
   }
   rotate(); setInterval(rotate, 5000);
 })();
+<title>Marie Kate | Booking</title>
+
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+(function() {
+    emailjs.init({
+        publicKey: "5q5NwQq81hwWTO7A4"
+    });
+})();
+</script>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fff0f5, #ffe0eb, #ffffff);
+    min-height: 100vh;
+    padding: 30px 15px;
+    color: #222;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+}
+
+.header {
+    background: linear-gradient(135deg, #ed3d83, #a90050);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+}
+
+.brand {
+    display: inline-block;
+    background: white;
+    color: #c2185b;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.form-content {
+    padding: 30px;
+}
+
+.section-title {
+    color: #c2185b;
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: #fffafa;
+}
+
+input:focus, select:focus {
+    border-color: #ed3d83;
+    box-shadow: 0 0 5px rgba(237,61,131,0.2);
+}
+
+.price-box {
+    background: #fff0f5;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.price-box h3 {
+    color: #c2185b;
+    margin-bottom: 12px;
+}
+
+.price-box p {
+    padding: 9px 0;
+    border-bottom: 1px solid #f5c7d8;
+    font-size: 14px;
+}
+
+.age-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.age-check input {
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+}
+
+.age-check label {
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ed3d83, #a90050);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.notice {
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.footer {
+    background: #fff0f5;
+    text-align: center;
+    padding: 20px;
+    color: #a90050;
+    font-size: 13px;
+}
+
+.message {
+    display: none;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.success {
+    background: #e7f8ed;
+    color: #176b35;
+}
+
+.error {
+    background: #ffe5e5;
+    color: #a00000;
+}
+
+@media(max-width: 480px) {
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .form-content {
+        padding: 22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="brand">MARIE KATE</div>
+
+        <h1>HOOK UP WITH ME ❤️</h1>
+
+        <p>Welcome! Complete the booking enquiry form below.</p>
+
+    </div>
+
+    <div class="form-content">
+
+        <h2 class="section-title">Personal Information</h2>
+
+        <form id="bookingForm">
+
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" name="name"
+                placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Where Do You Live?</label>
+                <input type="text" name="location"
+                placeholder="Enter your city or location" required>
+            </div>
+
+            <div class="form-group">
+                <label>Select Your Gender</label>
+                <select name="gender" required>
+                    <option value="">Choose gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                    <option>Prefer not to say</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Do You Live In The UK?</label>
+                <select name="uk_resident" required>
+                    <option value="">Select an answer</option>
+                    <option>YES</option>
+                    <option>NO</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Your Gmail Address</label>
+                <input type="email" name="email"
+                placeholder="example@gmail.com" required>
+            </div>
+
+            <h2 class="section-title">Booking Preferences</h2>
+
+            <div class="form-group">
+                <label>What Do You Prefer?</label>
+                <select name="service" required>
+                    <option value="">Select your preference</option>
+                    <option>Hook Up</option>
+                    <option>Massage</option>
+                </select>
+            </div>
+
+            <div class="price-box">
+
+                <h3>Available Packages ❤️</h3>
+
+                <p>1 Hour — £75</p>
+                <p>2 Hours — £150</p>
+                <p>3 Hours — £220</p>
+                <p>Half A Day — £300</p>
+                <p>Overnight — £350</p>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Select Your Preferred Package</label>
+
+                <select name="package" required>
+                    <option value="">Choose a package</option>
+                    <option value="1 Hour - £75">1 Hour — £75</option>
+                    <option value="2 Hours - £150">2 Hours — £150</option>
+                    <option value="3 Hours - £220">3 Hours — £220</option>
+                    <option value="Half A Day - £300">Half A Day — £300</option>
+                    <option value="Overnight - £350">Overnight — £350</option>
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Preferred Payment Method</label>
+
+                <select name="payment_method" required>
+                    <option value="">Choose payment method</option>
+                    <option>Bank Transfer</option>
+<option> Giftcard</option>                   
+<option>PayPal</option>
+                    <option>Other</option>
+                </select>
+
+            </div>
+
+            <div class="age-check">
+                <input type="checkbox" id="age" required>
+                <label for="age">
+                    I confirm that I am 18 years old or above.
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+                SUBMIT MY BOOKING ❤️
+            </button>
+
+            <div id="successMessage" class="message success">
+                ❤️ Your booking enquiry has been sent successfully!
+            </div>
+
+            <div id="errorMessage" class="message error">
+                Sorry! Something went wrong. Please try again.
+            </div>
+
+        </form>
+
+        <div class="notice">
+            Please provide accurate information.
+            Never share your bank password, PIN or confidential
+            payment credentials.
+            <br><br>
+ <h3>Note:"STICK TO YOUR MAIL,RESPOSE WOULD BE SENT THROUGH YOUR MAIL"</h3>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Marie Kate | Booking Enquiries
+        <br>
+        All Rights Reserved.
+    </div>
+
+</div>
+
+<script>
+
+const bookingForm = document.getElementById("bookingForm");
+const submitBtn = document.getElementById("submitBtn");
+
+bookingForm.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const successMessage = document.getElementById("successMessage");
+    const errorMessage = document.getElementById("errorMessage");
+
+    successMessage.style.display = "none";
+    errorMessage.style.display = "none";
+
+    submitBtn.disabled = true;
+    submitBtn.innerText = "SENDING BOOKING...";
+
+    try {
+
+        await emailjs.sendForm(
+            "service_lak8oed",
+            "template_e8339hh",
+            bookingForm
+        );
+
+        successMessage.style.display = "block";
+
+        bookingForm.reset();
+
+        submitBtn.innerText = "BOOKING SENT SUCCESSFULLY ❤️STICK TO YOUR MAIL,RESPOSE WOULD BE SENT THROUGH YOUR MAIL";
+
+    } catch(error) {
+
+        console.error("EmailJS Error:", error);
+
+        errorMessage.style.display = "block";
+
+        submitBtn.disabled = false;
+        submitBtn.innerText = "SUBMIT MY BOOKING ❤️";
+
+    }
+
+});
+
 </script>
 </body>
 </html>
