@@ -127,7 +127,23 @@ footer{text-align:center;padding:40px 22px 60px;color:var(--muted);font-size:.85
     <img src="https://res.cloudinary.com/ypuyeudy/image/upload/f_auto,q_auto/IMG_4047" alt="Evening yum yum">
     <p>Yum Yum Evening</p>
   </div>
-
+<image src="https://res.cloudinary.com/bcokgsks/image/upload/IMG_4035.jpg" alg="yummy day">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4046" alt="IMG_4046">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4051" alt="IMG_4051">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4052" alt="IMG_4052">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4007" alt="IMG_4007">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4013" alt="IMG_4013">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4033" alt="IMG_4033">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4036" alt="IMG_4036">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4034" alt="IMG_4034">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4039" alt="IMG_4039">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4048" alt="IMG_4048">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4049" alt="IMG_4049">
+<img src="https://res.cloudinary.com/bcokgsks/image/upload/f_auto,q_auto/IMG_4050" alt="IMG_4050">
+<video controls width="350">
+    <source src="https://res.cloudinary.com/bcokgsks/video/upload/ScreenRecording_12-11-2026_19-41-27_1.mov" type="video/quicktime">
+    Your browser does not support video playback.
+</video>
 </section>
 
   <section class="blk" id="quotes">
